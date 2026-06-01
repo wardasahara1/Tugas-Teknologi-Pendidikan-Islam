@@ -1,0 +1,66 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #ffd6ec, #d6e4ff);
+    min-height: 100vh;
+}
+
+/* Bunga dekoratif */
+body::before{
+    content: "🌸 🌷 🌸 🌺";
+    position: fixed;
+    top: 10px;
+    left: 20px;
+    font-size: 30px;
+}
+
+body::after{
+    content: "🌺 🌸 🌷 🌸";
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+    font-size: 30px;
+}
+
+header{
+    background: linear-gradient(90deg, #ff8fc7, #8fb8ff);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+main{
+    background-color: rgba(255,255,255,0.9);
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+h1{
+    margin: 0;
+}
+
+h2{
+    color: #ff69b4;
+}
+
+p, li{
+    line-height: 1.8;
+}
+
+button{
+    background: linear-gradient(90deg, #ff8fc7, #8fb8ff);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
